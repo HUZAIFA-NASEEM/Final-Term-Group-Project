@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodRescue | Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">♻</div>
+            <div>
+                <h2>FoodRescue</h2>
+                <span>Waste Management</span>
+            </div>
+        </div>
+
+        <div class="menu-label">MAIN MENU</div>
+
+        <nav class="navigation">
+            <a href="#" class="nav-link active" data-page="dashboard">
+                <span>▦</span> Dashboard
+            </a>
+            <a href="#" class="nav-link" data-page="donations">
+                <span>♧</span> Manage Donations
+            </a>
+            <a href="#" class="nav-link" data-page="add-donation">
+                <span>＋</span> Add Donation
+            </a>
+            <a href="#" class="nav-link" data-page="requests">
+                <span>⇄</span> Food Requests
+            </a>
+            <a href="#" class="nav-link" data-page="allocation">
+                <span>⇥</span> Allocation
+            </a>
+            <a href="#" class="nav-link" data-page="priority">
+                <span>↗</span> Expiry Priority
+            </a>
+        </nav>
+
+        <div class="menu-label secondary-label">MANAGEMENT</div>
+
+        <nav class="navigation">
+            <a href="#" class="nav-link" data-page="organizations">
+                <span>♙</span> Organizations
+            </a>
+<a href="#" class="nav-link" data-page="reports">
+                <span>▤</span> Reports & Analytics
+            </a>
+            <a href="#" class="nav-link" data-page="history">
+                <span>◷</span> Transaction History
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile-avatar">SA</div>
+            <div class="profile-info">
+                <strong>System Admin</strong>
+                <span>Administrator</span>
+            </div>
+            <span class="profile-menu">•••</span>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">Pages / <strong id="breadcrumb">Dashboard</strong></div>
+                <h1 id="page-title">Dashboard Overview</h1>
+            </div>
+
+            <div class="topbar-right">
+                <div class="server-status">
+                    <span class="status-dot" id="status-dot"></span>
+                    <span id="server-status">Connecting...</span>
+                </div>
+                <div class="date-display" id="current-date"></div>
+                <div class="top-avatar">SA</div>
+            </div>
+        </header>
+
+        <section class="page-content" id="dashboard-page">
+
+            <div class="welcome-banner">
+                <div>
+                    <span class="welcome-tag">FOOD RESCUE MANAGEMENT</span>
+                    <h2>Welcome back, Administrator!</h2>
+                    <p>Monitor food donations, manage requests and help reduce food waste.</p>
+                </div>
+                <div class="welcome-icon">🌱</div>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <h2>Dashboard Statistics</h2>
+                    <p>Overview of food rescue activities</p>
+                </div>
+                <span class="demo-label">DEMO DATA</span>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Donations</span>
+                        <div class="stat-icon green">♧</div>
+                    </div>
+                    <h2>248</h2>
+                    <p class="stat-description">Registered food donations</p>
+                    <div class="stat-footer">Across all providers</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Food Available</span>
+                        <div class="stat-icon blue">▣</div>
+                    </div>
+                    <h2>1,840 <small>kg</small></h2>
+                    <p class="stat-description">Currently available food</p>
+                    <div class="stat-footer">Ready for allocation</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Food Rescued</span>
+                        <div class="stat-icon orange">♻</div>
+                    </div>
+                    <h2>5,620 <small>kg</small></h2>
+                    <p class="stat-description">Successfully allocated food</p>
+                    <div class="stat-footer">Total rescued quantity</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Pending Requests</span>
+                        <div class="stat-icon purple">◷</div>
+                    </div>
+                    <h2>18</h2>
+                    <p class="stat-description">Waiting for processing</p>
+                    <div class="stat-footer">Request queue</div>
+                </div>
+
+            </div>
+
+            <div class="content-grid">
+
+                <div class="panel donation-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>Recent Donations</h3>
+                            <p>Latest registered food donations</p>
+                        </div>
+                        <button class="text-button" data-go="donations">View All →</button>
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Donation ID</th>
+                                    <th>Food Item</th>
+                                    <th>Quantity</th>
+                                    <th>Expiry</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#FD101</td>
+                                    <td><strong>Biryani</strong></td>
+                                    <td>25 kg</td>
+                                    <td>Today</td>
+                                    <td><span class="badge warning">Urgent</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#FD102</td>
+                                    <td><strong>Fresh Bread</strong></td>
+                                    <td>40 kg</td>
+                                    <td>Tomorrow</td>
+                                    <td><span class="badge success">Available</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#FD103</td>
+                                    <td><strong>Rice</strong></td>
+                                    <td>60 kg</td>
+                                    <td>Dec 23</td>
+                                    <td><span class="badge success">Available</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#FD104</td>
+                                    <td><strong>Vegetables</strong></td>
+                                    <td>30 kg</td>
+                                    <td>Dec 21</td>
+                                    <td><span class="badge info">Partial</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="panel priority-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>Expiry Alerts</h3>
+                            <p>Food requiring urgent attention</p>
+                        </div>
+                        <span class="alert-icon">!</span>
+                    </div>
+
+                    <div class="priority-item">
+                        <div class="food-icon">🍛</div>
+                        <div class="priority-details">
+                            <strong>Biryani</strong>
+                            <span>25 kg available</span>
+                        </div>
+                        <span class="time urgent">Today</span>
+                    </div>
+
+                    <div class="priority-item">
+                        <div class="food-icon">🥬</div>
+                        <div class="priority-details">
+                            <strong>Fresh Vegetables</strong>
+                            <span>30 kg available</span>
+                        </div>
+                        <span class="time medium">1 day</span>
+                    </div>
+
+                    <div class="priority-item">
+                        <div class="food-icon">🍞</div>
+                        <div class="priority-details">
+                            <strong>Fresh Bread</strong>
+                            <span>40 kg available</span>
+                        </div>
+                        <span class="time normal">2 days</span>
+                    </div>
+
+                    <button class="full-button" data-go="priority">View Priority Queue</button>
+                </div>
+
+            </div>
+
+            <div class="panel bottom-panel">
+                <div>
+                    <h3>Food Rescue Mission</h3>
+                    <p>Every donation can make a difference. Help us connect surplus food with people who need it.</p>
+                </div>
+                <button class="primary-button" data-go="add-donation">＋ Register Donation</button>
+            </div>
+
+        </section>
+
+        <section class="page-content hidden" id="other-page"></section>
+
+        <footer class="footer">
+            Food Rescue & Waste Management System <span>•</span> C++ DSA Project
+        </footer>
+
+    </main>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
