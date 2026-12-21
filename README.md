@@ -4,5 +4,5 @@
 |--------|------|-------------------|------------------------|
 | M.Ziyad Farooq | Server core, expiry priority, routing | How requests reach the backend, which food expires first, shortest route | Min-heap |
 | Abdullah Faisal | Donations, search and sort | How donations are added, saved, found and sorted | Linked list, linear search |
-| Sajjad Nazar | Requests, allocation, history | How requests are processed in order and recorded | Queue |
-|  M.Huzaifa Naseem | Frontend dashboard | How the pages show data and call the backend | HTML, CSS, JavaScript,hash table |
+| Sajjad Nazar | Requests, allocation, history | How requests are processed in order and recorded | Queue,hash table |
+|  M.Huzaifa Naseem | Frontend dashboard | How the pages show data and call the backend | Hash table,Queue |
